@@ -1,0 +1,29 @@
+# macOS y estado personal de Xcode
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+build/
+*.xcarchive
+*.xcresult
+
+# Firma y configuración privada
+*.p12
+*.p8
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+Local.xcconfig
+Secrets.xcconfig
+
+# Datos de entrenamiento y respaldos locales
+*.store
+*.store-*
+*.sqlite
+*.sqlite-*
+Exports/
+Backups/
+PRStack_Export/

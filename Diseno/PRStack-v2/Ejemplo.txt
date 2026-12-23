@@ -1,0 +1,20 @@
+PRStack · Ejemplo ficticio de exportación parcial
+Objetivo: hipertrofia
+Rutina: Empuje · Día 1 · Pecho, hombros y tríceps
+Filtro: solo press inclinado con mancuernas, ejercicio 2 de 7, después de aperturas
+Peso en kg por mancuerna × repeticiones. Cada bajada pertenece a la serie indicada.
+Las series de calentamiento se registran aparte. Un dato ausente no equivale a cero.
+
+8 dic 2026
+Calentamiento: sin registro
+Efectivas: 1) 30 × 9 | 2) 30 × 8 | 3) 30 × 8
+
+15 dic 2026
+Calentamiento: 10 × 12 | 20 × 6
+Efectivas: 1) 30 × 10 | 2) 30 × 9 | 3) 30 × 8
+
+22 dic 2026
+Calentamiento: 10 × 12 | 20 × 6
+Efectivas: 1) 30 × 12 | 2) 30 × 10 | 3) 32 × 8
+Drop set de la serie 3: 24 × 6, luego 18 × 5
+Nota: cambié de banco en esta sesión.
